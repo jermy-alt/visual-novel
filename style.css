@@ -1,0 +1,815 @@
+:root {
+  --bg-outer: #050a14;
+  --panel-bg: rgba(9, 21, 44, 0.94);
+  --panel-solid: #0b1833;
+  --border-main: #38bdf8;
+  --border-light: #7dd3fc;
+  --border-shadow: #020617;
+  --accent-blue: #0ea5e9;
+  --accent-cyan: #22d3ee;
+  --accent-glow: rgba(56, 189, 248, 0.32);
+  --text-main: #f0f9ff;
+  --text-muted: #94a3b8;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Pixelify Sans', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at center, #0c1e3e 0%, var(--bg-outer) 100%);
+  color: var(--text-main);
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  user-select: none;
+}
+
+/* Kontainer Utama 16:9 */
+#vn-container {
+  position: relative;
+  width: min(100vw, calc(100vh * (16 / 9)));
+  height: min(100vh, calc(100vw * (9 / 16)));
+  aspect-ratio: 16 / 9;
+  background: linear-gradient(135deg, #061024 0%, #0d284e 100%);
+  border: 4px solid var(--border-main);
+  box-shadow:
+    0 0 0 4px var(--border-shadow),
+    0 0 28px var(--accent-glow),
+    0 14px 38px rgba(0, 0, 0, 0.85);
+  overflow: hidden;
+}
+
+/* Efek Getar Layar Saat Salah Jawab */
+.screen-shake {
+  animation: containerShake 0.35s ease-in-out;
+}
+
+@keyframes containerShake {
+  0%, 100% { transform: translate(0, 0); }
+  20% { transform: translate(-6px, 3px); }
+  40% { transform: translate(6px, -3px); }
+  60% { transform: translate(-4px, -2px); }
+  80% { transform: translate(4px, 2px); }
+}
+
+.screen {
+  position: absolute;
+  inset: 0;
+  display: none;
+  flex-direction: column;
+}
+
+.screen.active {
+  display: flex;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.pixel-box {
+  background: linear-gradient(160deg, rgba(13, 31, 64, 0.96) 0%, rgba(7, 17, 38, 0.97) 100%);
+  border: 3px solid var(--border-main);
+  box-shadow:
+    inset 0 0 0 3px #173566,
+    0 6px 0 var(--border-shadow),
+    0 0 20px rgba(14, 165, 233, 0.2);
+  padding: 20px;
+}
+
+button {
+  background: linear-gradient(180deg, #163666 0%, #0c2142 100%);
+  color: var(--text-main);
+  border: 2px solid var(--border-main);
+  box-shadow: 0 3px 0 var(--border-shadow);
+  padding: 8px 16px;
+  font-size: clamp(0.85rem, 1.35vw, 1.1rem);
+  cursor: pointer;
+  transition: transform 0.08s ease, background 0.15s ease, box-shadow 0.15s ease;
+}
+
+button:hover:not(:disabled) {
+  background: linear-gradient(135deg, #0284c7 0%, #38bdf8 100%);
+  color: #031024;
+  border-color: var(--border-light);
+  font-weight: 700;
+  box-shadow: 0 3px 0 var(--border-shadow), 0 0 12px var(--accent-glow);
+  transform: translateY(-2px);
+}
+
+button:active:not(:disabled) {
+  transform: translateY(1px);
+  box-shadow: 0 1px 0 var(--border-shadow);
+}
+
+button:disabled {
+  background: linear-gradient(180deg, #0d192e 0%, #081020 100%);
+  border-color: #29436b;
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Custom Scrollbar Biru Tech */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #071124;
+}
+::-webkit-scrollbar-thumb {
+  background: #1d4ed8;
+  border: 1px solid var(--border-main);
+}
+
+/* 1. LAYAR MENU UTAMA */
+#title-screen {
+  justify-content: center;
+  align-items: center;
+  background:
+    linear-gradient(rgba(56, 189, 248, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(56, 189, 248, 0.07) 1px, transparent 1px),
+    linear-gradient(135deg, #040b1a 0%, #0a244d 45%, #124682 80%, #1d70b8 100%);
+  background-size: 28px 28px, 28px 28px, 100% 100%;
+  text-align: center;
+}
+
+.title-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 20px 36px;
+  background: linear-gradient(165deg, rgba(8, 21, 46, 0.88) 0%, rgba(13, 35, 74, 0.86) 100%);
+  border: 3px solid var(--border-main);
+  box-shadow:
+    inset 0 0 0 3px #163463,
+    0 8px 0 var(--border-shadow),
+    0 0 24px rgba(56, 189, 248, 0.25);
+}
+
+#game-title {
+  font-size: clamp(1.7rem, 3.8vw, 3rem);
+  color: var(--accent-cyan);
+  text-shadow:
+    3px 3px 0 var(--border-shadow),
+    0 0 16px rgba(34, 211, 238, 0.45);
+  letter-spacing: 1px;
+}
+
+.subtitle {
+  font-size: clamp(0.9rem, 1.5vw, 1.15rem);
+  color: var(--border-light);
+  margin-bottom: 6px;
+}
+
+.menu-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  width: 230px;
+}
+
+.menu-buttons button {
+  padding: 6px 14px;
+}
+
+/* 2. LAYAR INPUT NAMA MC */
+#name-screen {
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at center, rgba(13, 36, 74, 0.9) 0%, rgba(4, 10, 24, 0.94) 100%);
+}
+
+#name-screen .pixel-box {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: min(400px, 85%);
+  text-align: center;
+}
+
+#name-screen h2 {
+  color: var(--accent-cyan);
+}
+
+#mc-name-input {
+  background-color: #061024;
+  color: var(--accent-cyan);
+  border: 2px solid var(--border-main);
+  padding: 10px;
+  font-size: 1.15rem;
+  text-align: center;
+  outline: none;
+}
+
+#mc-name-input:focus {
+  border-color: var(--border-light);
+  box-shadow: 0 0 12px var(--accent-glow);
+}
+
+.row-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+/* 3. LAYAR PILIH EPISODE */
+#episode-screen {
+  justify-content: center;
+  align-items: center;
+  background:
+    linear-gradient(rgba(56, 189, 248, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(56, 189, 248, 0.05) 1px, transparent 1px),
+    linear-gradient(135deg, #050d1f 0%, #0d2b57 55%, #164e8c 100%);
+  background-size: 24px 24px, 24px 24px, 100% 100%;
+}
+
+.episode-box {
+  width: min(640px, 90%);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.episode-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #1d437a;
+  padding-bottom: 8px;
+}
+
+.episode-header h2 {
+  color: var(--accent-cyan);
+}
+
+#episode-player-label {
+  color: var(--border-light);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+#episodes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 270px;
+  overflow-y: auto;
+}
+
+.episode-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  background: linear-gradient(90deg, rgba(9, 23, 48, 0.96) 0%, rgba(16, 40, 82, 0.92) 100%);
+  border: 2px solid var(--border-main);
+  padding: 12px 16px;
+  cursor: pointer;
+  transition: transform 0.1s ease, background 0.15s ease, box-shadow 0.15s ease;
+}
+
+.episode-card:hover:not(.locked) {
+  background: linear-gradient(90deg, rgba(14, 38, 79, 0.98) 0%, rgba(24, 62, 122, 0.95) 100%);
+  border-color: var(--border-light);
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.25);
+  transform: translateX(4px);
+}
+
+.episode-card.locked {
+  border-color: #243c63;
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.episode-card-info h3 {
+  font-size: 1.05rem;
+  color: var(--text-main);
+  margin-bottom: 4px;
+}
+
+.episode-card.locked .episode-card-info h3 {
+  color: var(--text-muted);
+}
+
+.episode-card-info p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.35;
+}
+
+.badge-status {
+  padding: 5px 10px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  border: 2px solid var(--border-light);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.badge-available {
+  background: linear-gradient(135deg, #0284c7 0%, #38bdf8 100%);
+  color: #031024;
+}
+
+.badge-coming-soon {
+  background-color: #0c1b36;
+  color: var(--border-light);
+  border-color: #33558a;
+}
+
+/* 4. LAYAR PERMAINAN (GAMEPLAY) */
+#game-screen {
+  background-color: #060f21;
+}
+
+#bg-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  image-rendering: auto;
+  z-index: 1;
+  transition: opacity 0.3s ease;
+}
+
+#character-layer {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  z-index: 2;
+  pointer-events: none;
+}
+
+#char-sprite {
+  height: 86%;
+  max-width: 70%;
+  object-fit: contain;
+  image-rendering: pixelated;
+  transform-origin: bottom center;
+  animation: charBreathe 2.8s ease-in-out infinite;
+}
+
+@keyframes charBreathe {
+  0%, 100% { transform: translateY(0) scaleY(1); }
+  50% { transform: translateY(3px) scaleY(0.99); }
+}
+
+.anim-bounce {
+  animation: charBounce 0.45s ease, charBreathe 2.8s ease-in-out 0.45s infinite !important;
+}
+
+@keyframes charBounce {
+  0%, 100% { transform: translateY(0); }
+  35% { transform: translateY(-16px); }
+  70% { transform: translateY(3px); }
+}
+
+.anim-shake {
+  animation: charShake 0.4s ease, charBreathe 2.8s ease-in-out 0.4s infinite !important;
+}
+
+@keyframes charShake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-10px); }
+  50% { transform: translateX(10px); }
+  75% { transform: translateX(-6px); }
+}
+
+.anim-droop {
+  animation: charDroop 0.6s ease, charBreathe 3.4s ease-in-out 0.6s infinite !important;
+}
+
+@keyframes charDroop {
+  0% { transform: translateY(-6px); }
+  50% { transform: translateY(8px); }
+  100% { transform: translateY(0); }
+}
+
+/* Pilihan Dialog */
+#choices-container {
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(580px, 84%);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 4;
+}
+
+#choices-container button {
+  background: linear-gradient(90deg, rgba(8, 21, 46, 0.96) 0%, rgba(16, 41, 84, 0.95) 100%);
+  border: 3px solid var(--border-main);
+  padding: 11px 16px;
+  text-align: left;
+  font-size: clamp(0.9rem, 1.45vw, 1.15rem);
+}
+
+#choices-container button:hover {
+  background: linear-gradient(135deg, #0284c7 0%, #38bdf8 100%);
+  color: #031024;
+  border-color: var(--border-light);
+}
+
+/* Kotak Dialog Bawah */
+#dialogue-box {
+  position: absolute;
+  bottom: 3%;
+  left: 3%;
+  right: 3%;
+  height: 28%;
+  background: linear-gradient(180deg, rgba(11, 26, 54, 0.95) 0%, rgba(6, 15, 34, 0.97) 100%);
+  border: 3px solid var(--border-main);
+  box-shadow:
+    inset 0 0 0 3px #173566,
+    0 6px 0 var(--border-shadow),
+    0 0 18px rgba(14, 165, 233, 0.2);
+  padding: 22px 24px 14px;
+  z-index: 3;
+  cursor: pointer;
+}
+
+#speaker-name {
+  position: absolute;
+  top: -20px;
+  left: 18px;
+  background: linear-gradient(135deg, #0284c7 0%, #38bdf8 100%);
+  color: #031024;
+  font-weight: 700;
+  font-size: clamp(0.95rem, 1.5vw, 1.2rem);
+  padding: 4px 16px;
+  border: 2px solid var(--border-light);
+  box-shadow: 0 3px 0 var(--border-shadow);
+}
+
+#dialogue-text {
+  font-size: clamp(1rem, 1.75vw, 1.35rem);
+  line-height: 1.55;
+  color: var(--text-main);
+  margin-top: 4px;
+}
+
+#quick-menu {
+  position: absolute;
+  top: -18px;
+  right: 14px;
+  display: flex;
+  gap: 5px;
+}
+
+#quick-menu button {
+  padding: 3px 9px;
+  font-size: clamp(0.7rem, 1.05vw, 0.85rem);
+  background: linear-gradient(180deg, #122c54 0%, #091730 100%);
+}
+
+/* MODAL UMUM */
+.modal {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(3, 8, 20, 0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+
+.modal-content {
+  width: min(500px, 88%);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.modal-content h2 {
+  color: var(--accent-cyan);
+  border-bottom: 2px solid #1d437a;
+  padding-bottom: 8px;
+}
+
+.modal-content label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.05rem;
+}
+
+.modal-content input[type="range"] {
+  accent-color: var(--border-main);
+}
+
+#save-slots-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.save-slot-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #08152e 0%, #0f254d 100%);
+  border: 2px solid #284b82;
+  padding: 10px 14px;
+  cursor: pointer;
+}
+
+.save-slot-item:hover {
+  border-color: var(--border-light);
+  background: linear-gradient(90deg, #0e244d 0%, #183a75 100%);
+}
+
+/* KOLEKSI ENDING GALLERY */
+.ending-modal-box {
+  width: min(680px, 92%);
+}
+
+.ending-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #1d437a;
+  padding-bottom: 8px;
+}
+
+.ending-header h2 {
+  border: none;
+  padding: 0;
+}
+
+#ending-counter {
+  color: var(--border-light);
+  font-weight: 700;
+}
+
+#endings-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  max-height: 270px;
+  overflow-y: auto;
+}
+
+.ending-card {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  background: linear-gradient(135deg, #08152e 0%, #0f244a 100%);
+  border: 2px solid #284b82;
+  padding: 8px;
+}
+
+.ending-card.unlocked {
+  border-color: var(--border-main);
+  cursor: pointer;
+}
+
+.ending-card.unlocked:hover {
+  background: linear-gradient(135deg, #0e244d 0%, #193c78 100%);
+  border-color: var(--border-light);
+}
+
+.ending-thumb {
+  width: 96px;
+  height: 54px;
+  object-fit: cover;
+  border: 1px solid var(--border-main);
+  background-color: #050c1a;
+  flex-shrink: 0;
+}
+
+.ending-info h3 {
+  font-size: 0.95rem;
+  color: var(--accent-cyan);
+  margin-bottom: 3px;
+}
+
+.ending-info p {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.3;
+}
+
+/* PREVIEW CG FULLSCREEN */
+#modal-cg-viewer {
+  background-color: #020612;
+}
+
+#cg-viewer-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cg-viewer-caption {
+  position: absolute;
+  bottom: 3%;
+  left: 3%;
+  right: 3%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, rgba(8, 21, 46, 0.92) 0%, rgba(14, 36, 74, 0.92) 100%);
+  border: 2px solid var(--border-main);
+  padding: 8px 16px;
+}
+
+#cg-viewer-title {
+  color: var(--accent-cyan);
+  font-weight: 700;
+}
+
+/* HUD BAR HATI */
+#affection-hud {
+  position: absolute;
+  top: 3%;
+  left: 3%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(135deg, rgba(9, 22, 46, 0.94) 0%, rgba(16, 38, 77, 0.94) 100%);
+  border: 2px solid var(--border-main);
+  box-shadow: 0 3px 0 var(--border-shadow), 0 0 12px rgba(56, 189, 248, 0.2);
+  padding: 6px 12px;
+  z-index: 5;
+}
+
+#heart-icon {
+  color: #38bdf8;
+  font-size: 1.2rem;
+}
+
+.heart-bar-bg {
+  width: 120px;
+  height: 14px;
+  background-color: #050d1c;
+  border: 2px solid var(--border-main);
+  overflow: hidden;
+}
+
+#heart-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #0284c7 0%, #38bdf8 100%);
+  transition: width 0.3s ease, background 0.3s ease;
+}
+
+#heart-percent {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--border-light);
+}
+
+#heart-delta {
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin-left: 4px;
+}
+
+.delta-up { color: #34d399; }
+.delta-down { color: #f87171; }
+
+.thought-text {
+  color: #7dd3fc !important;
+  font-style: italic;
+}
+
+.settings-divider {
+  border: none;
+  border-top: 2px solid #1d437a;
+  margin: 2px 0;
+}
+
+.btn-danger {
+  background: linear-gradient(180deg, #5c1625 0%, #380b15 100%);
+  border-color: #f87171;
+  color: #fee2e2;
+}
+
+.btn-danger:hover:not(:disabled) {
+  background: linear-gradient(135deg, #dc2626 0%, #f87171 100%);
+  border-color: #fecaca;
+  color: #190408;
+  box-shadow: 0 3px 0 var(--border-shadow), 0 0 12px rgba(248, 113, 113, 0.4);
+}
+
+/* Pesan error input nama */
+.name-error {
+  color: #fecaca;
+  background: rgba(127, 29, 29, 0.35);
+  border: 2px solid #f87171;
+  padding: 6px 10px;
+  font-size: 0.9rem;
+  line-height: 1.35;
+}
+
+/* ============================================================
+   RESPONSIF HP  (tambahan; taruh paling bawah style.css)
+   ============================================================ */
+
+/* Semua perangkat: pakai tinggi layar yang sebenarnya (bukan 100vh yang ikut address bar HP) */
+html { -webkit-text-size-adjust: 100%; overscroll-behavior: none; }
+body {
+  height: 100vh;
+  height: 100dvh;
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation; /* matikan zoom dobel-tap */
+}
+#vn-container {
+  width: min(100vw, calc(100dvh * (16 / 9)));
+  height: min(100dvh, calc(100vw * (9 / 16)));
+}
+@media (pointer: coarse) {
+  button { min-height: 40px; }
+}
+
+/* ---------- HP PORTRAIT: panggung 4:3 di atas, kotak dialog di bawah ---------- */
+@media (orientation: portrait) and (max-width: 900px) {
+  #vn-container { width: 100%; height: 100%; border-width: 0; box-shadow: none; }
+
+  #game-screen { --stage-h: 75vw; --panel-h: calc(100% - var(--stage-h) - 40px); }
+  #game-screen.is-cg { --stage-h: 56.25vw; } /* CG 16:9 tampil utuh */
+
+  #bg-image, #character-layer { inset: 0 0 auto 0; height: var(--stage-h); }
+  #char-sprite { height: 100%; max-width: 100%; }
+
+  #affection-hud { top: 8px; left: 8px; padding: 4px 8px; gap: 6px; }
+  .heart-bar-bg { width: 90px; }
+
+  #dialogue-box {
+    top: calc(var(--stage-h) + 30px);
+    bottom: max(10px, env(safe-area-inset-bottom));
+    left: 10px; right: 10px; height: auto;
+    display: flex; flex-direction: column;
+    padding: 18px 14px 10px;
+  }
+  #dialogue-text { flex: 1 1 auto; min-height: 0; overflow-y: auto; font-size: 1.05rem; line-height: 1.5; }
+  #quick-menu { position: static; flex: none; width: 100%; margin-top: 8px; gap: 4px; }
+  #quick-menu button { flex: 1; min-height: 38px; padding: 4px 2px; font-size: 0.75rem; }
+
+  #choices-container {
+    top: auto; bottom: max(10px, env(safe-area-inset-bottom));
+    left: 10px; right: 10px; transform: none; width: auto;
+    max-height: calc(var(--panel-h) * 0.62); overflow-y: auto; gap: 8px;
+  }
+  #choices-container button { font-size: 0.95rem; padding: 10px 12px; min-height: 44px; }
+  /* saat pilihan muncul, kotak dialog mengecil jadi "pertanyaan" di atas pilihan */
+  #choices-container:not(.hidden) ~ #dialogue-box { bottom: auto; height: calc(var(--panel-h) * 0.36); }
+
+  .episode-box { width: 92%; }
+  #episodes-list { max-height: min(52dvh, 460px); }
+  .modal-content, .ending-modal-box { width: 92%; }
+  #endings-grid { grid-template-columns: 1fr; }
+  #cg-viewer-img { object-fit: contain; }
+  .title-content { max-width: 92%; padding: 18px 20px; }
+}
+
+/* ---------- HP LANDSCAPE: layar penuh, teks & kotak diperkecil ---------- */
+@media (orientation: landscape) and (max-height: 520px) {
+  #vn-container { width: 100%; height: 100%; border-width: 2px; box-shadow: none; }
+  button { font-size: 0.85rem; padding: 6px 12px; }
+  .pixel-box { padding: 12px; }
+
+  .title-content { padding: 10px 24px; gap: 4px; }
+  #game-title { font-size: clamp(1.3rem, 6vh, 2rem); }
+  .subtitle { font-size: 0.85rem; margin-bottom: 2px; }
+  .menu-buttons { display: grid; grid-template-columns: 1fr 1fr; width: min(440px, 80vw); gap: 6px; }
+
+  #name-screen .pixel-box { gap: 10px; }
+  .episode-box { max-height: 94%; gap: 8px; }
+  #episodes-list { flex: 1 1 auto; min-height: 0; max-height: none; }
+  .modal-content { max-height: 94%; gap: 8px; overflow-y: auto; }
+  .modal-content h2 { font-size: 1.1rem; }
+  #save-slots-list, #endings-grid { max-height: none; }
+
+  #affection-hud { top: 8px; left: max(3%, env(safe-area-inset-left)); padding: 3px 8px; }
+  .heart-bar-bg { width: 90px; height: 10px; }
+  #char-sprite { height: 80%; }
+
+  #dialogue-box {
+    left: max(3%, env(safe-area-inset-left)); right: max(3%, env(safe-area-inset-right));
+    bottom: 3%; height: auto; min-height: 27%; max-height: 55%;
+    display: flex; flex-direction: column; padding: 16px 18px 10px;
+  }
+  #dialogue-text { flex: 1 1 auto; min-height: 0; overflow-y: auto; font-size: max(13px, 4vh); line-height: 1.4; }
+  #speaker-name { top: -16px; font-size: 0.85rem; padding: 2px 12px; }
+  #quick-menu { top: -30px; }
+  #quick-menu button { font-size: 0.7rem; padding: 2px 8px; min-height: 28px; }
+
+  #choices-container { top: 6%; width: min(620px, 80%); max-height: 50%; overflow-y: auto; gap: 6px; }
+  #choices-container button { font-size: 0.85rem; padding: 6px 12px; }
+}

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Kode Keras: Anak Kampus</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Kontainer Utama Rasio 16:9 -->
+  <div id="vn-container">
+
+    <!-- 1. LAYAR MENU UTAMA -->
+    <section id="title-screen" class="screen active">
+      <div class="title-content">
+        <h1 id="game-title">Kode Keras: Anak Kampus</h1>
+        <p class="subtitle">Bertahan Hidup dari Cewek Keras Kepala</p>
+
+        <div class="menu-buttons">
+          <button id="btn-new-game">New Game</button>
+          <button id="btn-continue" disabled>Continue</button>
+          <button id="btn-open-episodes">Pilih Episode</button>
+          <button id="btn-open-load">Load Game</button>
+          <button id="btn-open-endings">Koleksi Ending</button>
+          <button id="btn-open-settings">Settings</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. LAYAR INPUT NAMA MC -->
+    <section id="name-screen" class="screen">
+      <div class="pixel-box">
+        <h2>Siapa namamu?</h2>
+        <input type="text" id="mc-name-input" placeholder="Masukkan nama..." maxlength="15">
+        <p id="name-error" class="name-error hidden" role="alert"></p>
+        <div class="row-buttons">
+          <button id="btn-cancel-name">Kembali</button>
+          <button id="btn-confirm-name">Lanjut</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. LAYAR PILIH EPISODE -->
+    <section id="episode-screen" class="screen">
+      <div class="pixel-box episode-box">
+        <div class="episode-header">
+          <h2>Pilih Episode</h2>
+          <span id="episode-player-label">MC: Raka</span>
+        </div>
+        <div id="episodes-list"></div>
+        <button id="btn-back-from-episodes">Kembali ke Menu</button>
+      </div>
+    </section>
+
+    <!-- 4. LAYAR PERMAINAN (GAMEPLAY) -->
+    <section id="game-screen" class="screen">
+      <!-- HUD Bar Hati -->
+      <div id="affection-hud">
+        <span id="heart-icon">♥</span>
+        <div class="heart-bar-bg">
+          <div id="heart-bar-fill" style="width: 20%;"></div>
+        </div>
+        <span id="heart-percent">20%</span>
+        <span id="heart-delta" class="hidden"></span>
+      </div>
+
+      <!-- Latar Belakang / Event CG 2D & Sprite Karakter Pixel -->
+      <img id="bg-image" src="" alt="Background">
+      <div id="character-layer">
+        <img id="char-sprite" src="" alt="Character">
+      </div>
+
+      <!-- Pilihan Dialog -->
+      <div id="choices-container" class="hidden"></div>
+
+      <!-- Kotak Dialog Bawah -->
+      <div id="dialogue-box">
+        <div id="speaker-name">Nama Karakter</div>
+        <p id="dialogue-text">Teks dialog akan muncul di sini...</p>
+
+        <!-- Quick Menu VN -->
+        <div id="quick-menu">
+          <button id="btn-history">Log</button>
+          <button id="btn-auto">Auto</button>
+          <button id="btn-save">Save</button>
+          <button id="btn-load-ingame">Load</button>
+          <button id="btn-settings-ingame">Setting</button>
+          <button id="btn-home">Title</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. MODAL SAVE / LOAD -->
+    <div id="modal-saveload" class="modal hidden">
+      <div class="pixel-box modal-content">
+        <h2 id="saveload-title">Save Game</h2>
+        <div id="save-slots-list"></div>
+        <button id="btn-close-saveload">Tutup</button>
+      </div>
+    </div>
+
+    <!-- 6. MODAL KOLEKSI ENDING -->
+    <div id="modal-endings" class="modal hidden">
+      <div class="pixel-box modal-content ending-modal-box">
+        <div class="ending-header">
+          <h2>Koleksi Ending</h2>
+          <span id="ending-counter">0 / 4 Terbuka</span>
+        </div>
+        <div id="endings-grid"></div>
+        <button id="btn-close-endings">Tutup</button>
+      </div>
+    </div>
+
+    <!-- 7. MODAL PREVIEW CG FULLSCREEN -->
+    <div id="modal-cg-viewer" class="modal hidden">
+      <img id="cg-viewer-img" src="" alt="Event CG Preview">
+      <div class="cg-viewer-caption">
+        <span id="cg-viewer-title">Judul Ending</span>
+        <button id="btn-close-cg">Tutup Gambar</button>
+      </div>
+    </div>
+
+    <!-- 8. MODAL SETTINGS -->
+    <div id="modal-settings" class="modal hidden">
+      <div class="pixel-box modal-content">
+        <h2>Pengaturan</h2>
+        <label>Volume BGM: <input type="range" id="bgm-volume" min="0" max="1" step="0.1" value="0.5"></label>
+        <label>Kecepatan Teks: <input type="range" id="text-speed" min="10" max="80" step="10" value="30"></label>
+        <hr class="settings-divider">
+        <button id="btn-reset-all" class="btn-danger">Reset Semua Progres (0%)</button>
+        <button id="btn-close-settings">Tutup</button>
+      </div>
+    </div>
+
+  </div>
+
+  <audio id="bgm-player" loop></audio>
+  <audio id="sfx-player"></audio>
+
+  <script src="sprites.js"></script>
+  <script src="story.js"></script>
+  <script src="namefilter.js"></script>
+  <script src="engine.js"></script>
+</body>
+</html>
