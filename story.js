@@ -78,10 +78,10 @@ const ENDINGS_CATALOG = [
   },
   {
     id: "true_ep4",
-    episode: "ep4",
     title: "Status Baru: Resmi Milik Bersama",
+    type: "TRUE ENDING (EP 4)",
     desc: "Ujian berhasil ditaklukkan dan keraguan terjawab di bawah lampu taman malam. Kamu dan Alya resmi berpacaran.",
-    type: "true"
+    cg: "assets/cg/cg_true_ep4.jpg"
   },
   {
     id: "bad_ending_global",
