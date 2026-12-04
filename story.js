@@ -37,9 +37,20 @@ const EPISODES_DATA = [
     number: "Episode 4",
     title: "Pekan Ujian & Status Baru",
     desc: "Pekan UTS dimulai—pembuktian dan jawaban atas perasaan yang menggantung.",
-    available: false,
+    available: true,
     startScene: "ep4_start",
-    requires: "ep3"
+    requires: "ep3",
+    trueEndingId: "true_ep4",
+    gameOverScene: "bad_ending_polos"
+  },
+  {
+    id: "ep5",
+    number: "Episode 5",
+    title: "Coming Soon: Bayangan di Tengah Panggung",
+    desc: "COMING SOON — Proyek kampus mempertemukanmu satu tim inti dengan Clarissa. Seberapa kuat batas yang bisa kamu jaga?",
+    available: false,
+    startScene: "ep5_start",
+    requires: "ep4"
   }
 ];
 
@@ -64,6 +75,13 @@ const ENDINGS_CATALOG = [
     type: "TRUE ENDING (EP 3)",
     desc: "Mengungguli pesona Damar lewat ketulusan dan mengantar Alya pulang menjelang UTS.",
     cg: "assets/cg/cg_true_ep3.jpg"
+  },
+  {
+    id: "true_ep4",
+    episode: "ep4",
+    title: "Status Baru: Resmi Milik Bersama",
+    desc: "Ujian berhasil ditaklukkan dan keraguan terjawab di bawah lampu taman malam. Kamu dan Alya resmi berpacaran.",
+    type: "true"
   },
   {
     id: "bad_ending_global",
@@ -4188,5 +4206,261 @@ const STORY_DATA = {
     speaker: "SISTEM",
     text: "[BAD ENDING] Sikapmu yang ragu memberi kepastian membuat Alya memilih fokus mengejar targetnya sendiri tanpa menggantungkan harapan padamu.",
     isEnding: true
-  }
+  },
+  // ==========================================
+  // EPISODE 4: PEKAN UJIAN & STATUS BARU
+  // ==========================================
+  "ep4_start": {
+    bg: "Kampus.jpg",
+    sprite: "kevin_netral",
+    speaker: "Narator",
+    text: "Hari pertama Pekan Ujian Tengah Semester tiba. Lorong kampus pagi ini jauh lebih hening dari biasanya—dipenuhi mahasiswa yang sibuk menghafal catatan terakhir.",
+    next: "ep4_pagi_2"
+  },
+  "ep4_pagi_2": {
+    bg: "Kampus.jpg",
+    sprite: "kevin_senyum",
+    speaker: "Kevin",
+    text: "Bro, gila sih! Denger-denger kuis pemanasan kemarin nilai Damar nyaris sempurna. Dosen sampai muji dia di grup angkatan!",
+    next: "ep4_pagi_3"
+  },
+  "ep4_pagi_3": {
+    bg: "Kampus.jpg",
+    sprite: "alya_ngambek",
+    speaker: "Alya",
+    text: "Berisik banget sih pagi-pagi, Vin! Nih, {mc}, baca ringkasan studi kasus yang kemarin kita bahas. Jangan ge-er, aku cuma nggak mau partner belajarku nilainya anjlok!",
+    next: "ep4_damar_1"
+  },
+  "ep4_damar_1": {
+    bg: "Kampus.jpg",
+    sprite: "damar_senyum",
+    speaker: "Damar",
+    text: "Pagi, Alya, {mc}. Semangat buat ujian hari ini ya. Oh iya Al, nanti siang habis ujian selesai, mau makan siang bareng sekalian bahas referensi lomba?",
+    next: "ep4_choice_1"
+  },
+  "ep4_choice_1": {
+    bg: "Kampus.jpg",
+    sprite: "alya_netral",
+    speaker: "{mc}",
+    text: "Alya melirik sekilas ke arahku, menunggu reaksiku di depan Damar. Apa yang harus kukatakan?",
+    choices: [
+      {
+        text: "Tetap tenang dan hargai waktu belajar bareng Alya sebelum masuk kelas",
+        affection: 10,
+        next: "ep4_c1_baik"
+      },
+      {
+        text: "Balas menyindir Damar dengan nada ketus di depan Alya",
+        affection: -5,
+        next: "ep4_c1_ketus"
+      },
+      {
+        text: "Minder dan langsung mempersilakan Alya pergi sama Damar",
+        affection: -10,
+        next: "ep4_c1_minder"
+      }
+    ]
+  },
+  "ep4_c1_baik": {
+    bg: "Kampus.jpg",
+    sprite: "alya_senyum",
+    speaker: "{mc}",
+    text: "Makasih, Mar. Kita juga udah siap kok—berkat catatan rangkuman Alya semalam. Ayo Al, keburu bel masuk.",
+    next: "ep4_ujian_1"
+  },
+  "ep4_c1_ketus": {
+    bg: "Kampus.jpg",
+    sprite: "alya_ngambek",
+    speaker: "Alya",
+    text: "Apaan sih kamu, {mc}? Orang nanya baik-baik malah dijawab judes. Ayo masuk kelas sekarang!",
+    next: "ep4_ujian_1"
+  },
+  "ep4_c1_minder": {
+    bg: "Kampus.jpg",
+    sprite: "alya_ngambek",
+    speaker: "Alya",
+    text: "Kok kamu malah nyuruh-nyuruh aku sih?! Terserah kamu deh!",
+    next: "ep4_ujian_1"
+  },
+  "ep4_ujian_1": {
+    bg: "Kelas.jpg",
+    sprite: "",
+    speaker: "Narator",
+    text: "Dua jam berlalu di dalam ruang ujian yang sunyi. Soal studi kasus logika di halaman terakhir ternyata persis dengan pola latihan yang dibedah bersama Alya kemarin.",
+    next: "ep4_ujian_2"
+  },
+  "ep4_ujian_2": {
+    bg: "Kelas.jpg",
+    sprite: "",
+    speaker: "{mc}",
+    text: "(Semua alur logikanya masuk akal. Tinggal rapikan bagian akhir... selesai!)",
+    next: "ep4_kantin_1"
+  },
+  "ep4_kantin_1": {
+    bg: "Kantin.jpg",
+    sprite: "kevin_senyum",
+    speaker: "Kevin",
+    text: "GOKIL, {mc}! Papan rekap nilai sementara udah keluar di portal! Nilai studi kasus kamu tembus 96, cuma selisih tipis banget sama Damar!",
+    next: "ep4_kantin_damar"
+  },
+  "ep4_kantin_damar": {
+    bg: "Kantin.jpg",
+    sprite: "damar_senyum",
+    speaker: "Damar",
+    text: "Selamat, {mc}. Solusi algoritma kamu tadi lebih efisien dari punyaku. Pantes Alya milih belajar bareng kamu. Kayaknya ajakan makan siangku tadi pending dulu ya, Al. Duluan!",
+    next: "ep4_choice_2"
+  },
+  "ep4_choice_2": {
+    bg: "Kantin.jpg",
+    sprite: "alya_malu",
+    speaker: "Alya",
+    text: "T-tuh kan! Apa kubilang, kalau kamu serius belajar juga pasti bisa. Jangan senyum-senyum gitu ah!",
+    choices: [
+      {
+        text: "Goda Alya dan ajak dia keluar malam ini buat merayakan hasil UTS",
+        affection: 10,
+        next: "ep4_c2_ajak"
+      },
+      {
+        text: "Sok jual mahal dan bilang semua itu murni karena otakmu sendiri",
+        affection: -5,
+        next: "ep4_c2_gengsi"
+      }
+    ]
+  },
+  "ep4_c2_ajak": {
+    bg: "Kantin.jpg",
+    sprite: "alya_senyum",
+    speaker: "Alya",
+    text: "B-boleh sih... lagian kepalaku juga capek habis mikir terus. Nanti malam jam tujuh jemput aku ya, jangan telat!",
+    next: "ep4_cafe_1"
+  },
+  "ep4_c2_gengsi": {
+    bg: "Kantin.jpg",
+    sprite: "alya_ngambek",
+    speaker: "Alya",
+    text: "Oh gitu?! Ya udah, besok-besok nggak usah minta rangkuman lagi ke aku! Tapi nanti malam tetap temenin aku ngopi, titik!",
+    next: "ep4_cafe_1"
+  },
+  "ep4_cafe_1": {
+    bg: "Cafe_Malam.jpg",
+    sprite: "alya_senyum",
+    speaker: "Narator",
+    text: "Malam harinya, suasana kafe terasa hangat dengan lampu temaram. Tanpa tumpukan diktat kuliah di atas meja, Alya terlihat jauh lebih tenang dan manis dari biasanya.",
+    next: "ep4_cafe_2"
+  },
+  "ep4_cafe_2": {
+    bg: "Cafe_Malam.jpg",
+    sprite: "alya_netral",
+    speaker: "Alya",
+    text: "Jujur, kemarin aku sempat takut kamu bakal nyerah pas dibanding-bandingin sama Damar. Aku bawel dan suka marah-marah ke kamu tuh karena aku peduli, {mc}.",
+    next: "ep4_cafe_3"
+  },
+  "ep4_cafe_3": {
+    bg: "Cafe_Malam.jpg",
+    sprite: "alya_malu",
+    speaker: "Alya",
+    text: "Cuma... kadang aku capek kalau orang-orang tahunya kita cuma 'partner belajar' atau 'teman satu kelas' doang.",
+    next: "ep4_choice_3"
+  },
+  "ep4_choice_3": {
+    bg: "Cafe_Malam.jpg",
+    sprite: "alya_netral",
+    speaker: "{mc}",
+    text: "Tatapan Alya tertuju lurus ke cangkir kopinya, menunggu kejujuranku.",
+    choices: [
+      {
+        text: "Akui bahwa alasanmu berjuang keras di UTS ini karena ingin pantas di samping Alya",
+        affection: 15,
+        next: "ep4_c3_jujur"
+      },
+      {
+        text: "Alihkan pembicaraan ke rencana liburan semester karena gugup",
+        affection: -10,
+        next: "ep4_c3_ngeles"
+      }
+    ]
+  },
+  "ep4_c3_jujur": {
+    bg: "Cafe_Malam.jpg",
+    sprite: "alya_malu",
+    speaker: "Alya",
+    text: "Kamu tuh... kalau ngomong suka bikin orang nggak bisa bales marah tahu nggak?! Ayo keluar, udaranya mulai pengap di dalam.",
+    next: "ep4_jalan_1"
+  },
+  "ep4_c3_ngeles": {
+    bg: "Cafe_Malam.jpg",
+    sprite: "alya_ngambek",
+    speaker: "Alya",
+    text: "Hmph. Selalu aja muter-muter kalau diajak ngomong serius. Ayo pulang aja deh.",
+    next: "ep4_jalan_1"
+  },
+  "ep4_jalan_1": {
+    bg: "Jalan_Malam.jpg",
+    sprite: "alya_netral",
+    speaker: "Narator",
+    text: "Kami berjalan berdampingan menyusuri trotoar malam yang diterangi lampu jalan. Angin malam berembus pelan, membuat langkah Alya mendadak melambat.",
+    next: "ep4_jalan_2"
+  },
+  "ep4_jalan_2": {
+    bg: "Jalan_Malam.jpg",
+    sprite: "alya_netral",
+    speaker: "Alya",
+    text: "{mc}... berhenti bentar di taman depan yuk. Aku mau nanya satu hal terakhir sebelum kita pulang.",
+    next: "ep4_taman_1"
+  },
+  "ep4_taman_1": {
+    bg: "Taman_Malam.jpg",
+    sprite: "alya_malu",
+    speaker: "Alya",
+    text: "Ujian tengah semester udah kelar. Pembuktian kamu juga udah jelas. Sekarang tinggal satu hal yang masih gantung: kita ini sebenarnya apa, {mc}?",
+    next: "ep4_choice_4"
+  },
+  "ep4_choice_4": {
+    bg: "Taman_Malam.jpg",
+    sprite: "alya_netral",
+    speaker: "{mc}",
+    text: "Di bawah lampu taman malam yang tenang, tidak ada lagi alasan untuk bersembunyi di balik gengsi.",
+    choices: [
+      {
+        text: "Tembak langsung: 'Aku nggak mau cuma jadi teman belajar. Jadi pacarku, Al.'",
+        affection: 20,
+        next: "ep4_confess_1"
+      },
+      {
+        text: "Ragu-ragu: 'Jalanin aja dulu kayak sekarang, nggak usah buru-buru kasih status.'",
+        affection: -20,
+        next: "ep4_gantung_1"
+      }
+    ]
+  },
+  "ep4_confess_1": {
+    bg: "Taman_Malam.jpg",
+    sprite: "alya_malu",
+    speaker: "Alya",
+    text: "Eh—?! B-bisa nggak sih ngomongnya pelan-pelan?! Jantungku hampir copot tahu nggak!",
+    next: "ep4_confess_2"
+  },
+  "ep4_confess_2": {
+    bg: "Taman_Malam.jpg",
+    sprite: "alya_senyum",
+    speaker: "Alya",
+    text: "Lama banget sih nembaknya, dasar cowok nggak peka... Iya, aku mau. Mulai malam ini kamu resmi punyaku, jangan berani-berani genit sama cewek lain di kampus!",
+    next: "true_ep4"
+  },
+  "true_ep4": {
+    bg: "Taman_Malam.jpg",
+    sprite: "alya_senyum",
+    speaker: "Narator",
+    text: "TRUE ENDING EPISODE 4 — STATUS BARU: RESMI MILIK BERSAMA. Ujian telah terlewati dan status hubungan kini jelas. Namun di kampus, tantangan baru bernama Clarissa sudah menunggu di depan mata...",
+    isEnding: true,
+    endingId: "true_ep4"
+  },
+  "ep4_gantung_1": {
+    bg: "Taman_Malam.jpg",
+    sprite: "alya_ngambek",
+    speaker: "Alya",
+    text: "Oh... jadi selama ini cuma aku yang berharap lebih ya? Maaf udah ganggu waktu kamu, {mc}. Aku pulang duluan.",
+    next: "bad_ending_polos"
+  },
 };
