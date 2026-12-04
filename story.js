@@ -927,7 +927,7 @@ const STORY_DATA = {
     choices: [
       { text: "\"Nggak apa-apa, yang penting jangan senyummu yang ilang dari layar.\"", affection: -15, target: "ep1_t7_gombal_1" },
       { text: "\"Makanya lain kali nyalain autosave, Al, biar nggak kejadian kayak gini.\"", affection: -15, target: "ep1_t7_bad_1" },
-      { text: "\"Tarik napas dulu, Al, bukan salahmu. Tadi draf awalmu udah sempat aku simpan salinannya.\"", affection: 10, target: "ep1_t7_ok_1" }
+      { text: "\"Tarik napas dulu, Al, bukan salahmu. Tadi draf awalmu udah sempat aku simpan salinannya.\"", affection: 8, target: "ep1_t7_ok_1" }
     ]
   },
   ep1_t7_ok_1: {
@@ -1722,7 +1722,7 @@ const STORY_DATA = {
     text: "(Jemarinya memegang pelan ujung lengan jaketmu saat dia menatapku di bawah atap parkiran.)",
     choices: [
       { text: "\"Soalnya sejak hari pertama aku udah betah banget godain kamu pas lagi judes.\"", affection: -15, target: "ending_gombal_fatal" },
-      { text: "\"Karena di balik sikap galakmu aku lihat kamu tulus, Al—dan aku memang pengin kenal kamu lebih dekat.\"", affection: 10, target: "ending_true_ep1" },
+      { text: "\"Karena di balik sikap galakmu aku lihat kamu tulus, Al—dan aku memang pengin kenal kamu lebih dekat.\"", affection: 8, target: "ending_true_ep1" },
       { text: "\"Karena kita satu tim, Al. Kamu pulang aman, urusan kelompok kita tuntas.\"", affection: -15, target: "ending_friendzone" }
     ]
   },
@@ -2946,7 +2946,7 @@ const STORY_DATA = {
     choices: [
       { text: "\"Kamu itu alasan kenapa malam mingguku nggak pernah sepi lagi, Al.\"", affection: -15, target: "ending_gombal_fatal_ep2" },
       { text: "\"Kamu partner terbaik sekaligus teman paling nyambung di kampus, Al.\"", affection: -15, target: "ending_ep2_temen" },
-      { text: "\"Bukan sekadar teman lagi, Al. Aku suka sama kamu, dan aku pengin kita jalan bareng secara resmi.\"", affection: 10, target: "ending_true_ep2" }
+      { text: "\"Bukan sekadar teman lagi, Al. Aku suka sama kamu, dan aku pengin kita jalan bareng secara resmi.\"", affection: 8, target: "ending_true_ep2" }
     ]
   },
 
@@ -4162,7 +4162,7 @@ const STORY_DATA = {
     text: "(Cahaya sore masuk melalui jendela lorong saat Alya menatapku tenang sambil menggenggam tanganku.)",
     choices: [
       { text: "\"Pokoknya ke mana pun kamu melangkah, aku bakal selalu jadi pengagum rahasia nomor satumu, Al.\"", affection: -15, target: "ending_gombal_fatal_ep3" },
-      { text: "\"Aku siap, Al. Kita nggak perlu jalan terburu-buru—yang penting saling percaya, saling dukung, dan terus bertumbuh bareng.\"", affection: 10, target: "ending_true_ep3" },
+      { text: "\"Aku siap, Al. Kita nggak perlu jalan terburu-buru—yang penting saling percaya, saling dukung, dan terus bertumbuh bareng.\"", affection: 8, target: "ending_true_ep3" },
       { text: "\"Kita jalanin aja dulu tanpa target apa-apa, lihat nanti gimana ke depannya.\"", affection: -15, target: "ending_ep3_ragu" }
     ]
   },
@@ -4252,7 +4252,7 @@ const STORY_DATA = {
     choices: [
       {
         text: "Tetap tenang dan hargai waktu belajar bareng Alya sebelum masuk kelas",
-        affection: 10,
+        affection: 8,
         target: "ep4_c1_baik"
       },
       {
@@ -4331,7 +4331,7 @@ const STORY_DATA = {
     choices: [
       {
         text: "Goda Alya dan ajak dia keluar malam ini buat merayakan hasil UTS",
-        affection: 10,
+        affection: 8,
         target: "ep4_c2_ajak"
       },
       {
@@ -4391,7 +4391,7 @@ const STORY_DATA = {
     choices: [
       {
         text: "Akui bahwa alasanmu berjuang keras di UTS ini karena ingin pantas di samping Alya",
-        affection: 15,
+        affection: 8,
         target: "ep4_c3_jujur"
       },
       {
