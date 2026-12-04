@@ -4416,51 +4416,56 @@ const STORY_DATA = {
     text: "Ujian tengah semester udah kelar. Pembuktian kamu juga udah jelas. Sekarang tinggal satu hal yang masih gantung: kita ini sebenarnya apa, {mc}?",
     next: "ep4_choice_4"
   },
-  "ep4_choice_4": {
-    bg: "Taman_Malam.jpg",
-    sprite: "alya_netral",
-    speaker: "{mc}",
-    text: "Di bawah lampu taman malam yang tenang, tidak ada lagi alasan untuk bersembunyi di balik gengsi.",
+  ep4_choice_4: {
+    chapter: "Ep 4 — Kepastian di Taman Malam",
+    bg: "assets/bg/Taman_Malam.jpg",
+    char: "assets/char/alya_netral.png",
+    speaker: "{mc} (Batin)",
+    thought: true,
+    text: "(Di bawah lampu taman malam yang tenang, tidak ada lagi alasan untuk bersembunyi di balik gengsi.)",
     choices: [
       {
-        text: "Tembak langsung: 'Aku nggak mau cuma jadi teman belajar. Jadi pacarku, Al.'",
+        text: "\"Aku nggak mau cuma jadi teman belajar. Jadi pacarku, Al.\"",
         affection: 20,
-        next: "ep4_confess_1"
+        target: "ending_true_ep4"
       },
       {
-        text: "Ragu-ragu: 'Jalanin aja dulu kayak sekarang, nggak usah buru-buru kasih status.'",
+        text: "\"Jalanin aja dulu kayak sekarang, nggak usah buru-buru kasih status.\"",
         affection: -20,
-        next: "ep4_gantung_1"
+        target: "ep4_gantung_1"
       }
     ]
   },
-  "ep4_confess_1": {
-    bg: "Taman_Malam.jpg",
-    sprite: "alya_malu",
+  ending_true_ep4: {
+    chapter: "TRUE CLEAR — EPISODE 4",
+    cg: "assets/cg/cg_true_ep4.jpg",
+    endingId: "true_ep4",
     speaker: "Alya",
     text: "Eh—?! B-bisa nggak sih ngomongnya pelan-pelan?! Jantungku hampir copot tahu nggak!",
-    next: "ep4_confess_2"
+    next: "ending_true_ep4_2"
   },
-  "ep4_confess_2": {
-    bg: "Taman_Malam.jpg",
-    sprite: "alya_senyum",
+  ending_true_ep4_2: {
+    chapter: "TRUE CLEAR — EPISODE 4",
+    cg: "assets/cg/cg_true_ep4.jpg",
+    endingId: "true_ep4",
     speaker: "Alya",
     text: "Lama banget sih nembaknya, dasar cowok nggak peka... Iya, aku mau. Mulai malam ini kamu resmi punyaku, jangan berani-berani genit sama cewek lain di kampus!",
-    next: "true_ep4"
+    next: "ending_true_ep4_summary"
   },
-  "true_ep4": {
-    bg: "Taman_Malam.jpg",
-    sprite: "alya_senyum",
-    speaker: "Narator",
-    text: "TRUE ENDING EPISODE 4 — STATUS BARU: RESMI MILIK BERSAMA. Ujian telah terlewati dan status hubungan kini jelas. Namun di kampus, tantangan baru bernama Clarissa sudah menunggu di depan mata...",
-    isEnding: true,
-    endingId: "true_ep4"
+  ending_true_ep4_summary: {
+    chapter: "TRUE CLEAR — EPISODE 4",
+    cg: "assets/cg/cg_true_ep4.jpg",
+    endingId: "true_ep4",
+    speaker: "SISTEM",
+    text: "[TRUE CLEAR EPISODE 4] Status Baru: Resmi Milik Bersama! Ujian telah terlewati dan status hubungan kini jelas—namun tantangan baru bernama Clarissa sudah menunggu di kampus.",
+    isEnding: true
   },
-  "ep4_gantung_1": {
-    bg: "Taman_Malam.jpg",
-    sprite: "alya_ngambek",
+  ep4_gantung_1: {
+    chapter: "Ep 4 — Kepastian di Taman Malam",
+    bg: "assets/bg/Taman_Malam.jpg",
+    char: "assets/char/alya_ngambek.png",
     speaker: "Alya",
     text: "Oh... jadi selama ini cuma aku yang berharap lebih ya? Maaf udah ganggu waktu kamu, {mc}. Aku pulang duluan.",
     next: "bad_ending_polos"
-  },
+  }
 };
