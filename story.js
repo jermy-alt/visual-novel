@@ -2549,7 +2549,7 @@ const STORY_DATA = {
     bg: "assets/bg/Kamar_Siang.jpg",
     speaker: "{mc} (Batin)",
     thought: true,
-    text: "(Chat pribadi dari Alya masuk dua menit setelah nama saya ditandai di grup kelas.)",
+    text: "(Chat pribadi dari Alya masuk dua menit setelah nama kamu ditandai di grup kelas.)",
     choices: [
       { text: "Balas: \"Serius nggak apa-apa, Al? Ya udah jadwal kita geser minggu depan aja ya biar aku bisa nemenin anak-anak.\"", affection: -20, target: "ep2_t9_bad_1" },
       { text: "Balas: \"Nggak bakal aku batalin, Al. Malam minggu ini udah aku kosongin khusus buat janji kita berdua.\"", affection: 9, target: "ep2_t9_ok_1" },
