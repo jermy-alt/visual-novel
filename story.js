@@ -1578,7 +1578,7 @@ const STORY_DATA = {
   // --- HARI 4 — BABAK 13: HUJAN DERAS DI PARKIRAN & RASA SUNGKAN ---
   ep1_126: {
     chapter: "Ep 1 — Hari 4: Hujan di Parkiran",
-    bg: "assets/bg/Lorong_Kampus.jpg",
+    bg: "assets/bg/Parkiran_Hujan.jpg",
     char: "assets/char/alya_kaget.png",
     speaker: "Narator",
     text: "Begitu sampai di teras dekat parkiran, gerimis mendadak berubah menjadi hujan deras.",
@@ -1586,7 +1586,7 @@ const STORY_DATA = {
   },
   ep1_127: {
     chapter: "Ep 1 — Hari 4: Hujan di Parkiran",
-    bg: "assets/bg/Lorong_Kampus.jpg",
+    bg: "assets/bg/Parkiran_Hujan.jpg",
     char: "assets/char/alya_lelah.png",
     speaker: "Alya",
     text: "Yah, deres banget... aplikasi ojolku muter terus nggak dapet driver karena jam bubaran kuliah.",
@@ -1594,7 +1594,7 @@ const STORY_DATA = {
   },
   ep1_128: {
     chapter: "Ep 1 — Hari 4: Hujan di Parkiran",
-    bg: "assets/bg/Lorong_Kampus.jpg",
+    bg: "assets/bg/Parkiran_Hujan.jpg",
     char: "assets/char/alya_datar.png",
     speaker: "Alya",
     text: "Kamu bawa motor kan, {mc}? Udah kamu pulang duluan aja mumpung hujannya belum makin malem. Kosku arahnya muter, nanti kamu malah basah kuyup.",
@@ -1603,7 +1603,7 @@ const STORY_DATA = {
 
   ep1_trap13: {
     chapter: "Ep 1 — Hari 4: Hujan di Parkiran",
-    bg: "assets/bg/Lorong_Kampus.jpg",
+    bg: "assets/bg/Parkiran_Hujan.jpg",
     char: "assets/char/alya_lelah.png",
     speaker: "{mc} (Batin)",
     thought: true,
@@ -1616,7 +1616,7 @@ const STORY_DATA = {
   },
   ep1_t13_ok_1: {
     chapter: "Ep 1 — Hari 4: Hujan di Parkiran",
-    bg: "assets/bg/Lorong_Kampus.jpg",
+    bg: "assets/bg/Parkiran_Hujan.jpg",
     char: "assets/char/alya_kaget.png",
     speaker: "Alya",
     text: "Kamu nyimpen jas hujan cadangan di jok motor? Rapi banget sih persiapannya...",
@@ -1624,7 +1624,7 @@ const STORY_DATA = {
   },
   ep1_t13_ok_2: {
     chapter: "Ep 1 — Hari 4: Hujan di Parkiran",
-    bg: "assets/bg/Lorong_Kampus.jpg",
+    bg: "assets/bg/Parkiran_Hujan.jpg",
     char: "assets/char/alya_salting.png",
     speaker: "{mc}",
     text: "Buat jaga-jaga musim hujan, Al. Muter dikit doang kok ke arah kosmu.",
@@ -1632,7 +1632,7 @@ const STORY_DATA = {
   },
   ep1_t13_ok_3: {
     chapter: "Ep 1 — Hari 4: Hujan di Parkiran",
-    bg: "assets/bg/Lorong_Kampus.jpg",
+    bg: "assets/bg/Parkiran_Hujan.jpg",
     char: "assets/char/alya_senyum.png",
     speaker: "Alya",
     text: "...Ya udah deh, aku batalin ojolnya. Makasih banyak ya, {mc}.",
@@ -1640,7 +1640,7 @@ const STORY_DATA = {
   },
   ep1_t13_gombal_1: {
     chapter: "Ep 1 — Hari 4: Hujan di Parkiran",
-    bg: "assets/bg/Lorong_Kampus.jpg",
+    bg: "assets/bg/Parkiran_Hujan.jpg",
     char: "assets/char/alya_ngambek.png",
     speaker: "Alya",
     text: "Jangan gombal di tengah hujan! Aku serius nggak mau ngerepotin kamu!",
@@ -1648,7 +1648,7 @@ const STORY_DATA = {
   },
   ep1_t13_gombal_2: {
     chapter: "Ep 1 — Hari 4: Hujan di Parkiran",
-    bg: "assets/bg/Lorong_Kampus.jpg",
+    bg: "assets/bg/Parkiran_Hujan.jpg",
     char: "assets/char/alya_datar.png",
     speaker: "{mc}",
     text: "Tenang, Al, di jok ada jas hujan cadangan kok. Ayo aku anter pulang.",
@@ -1656,7 +1656,7 @@ const STORY_DATA = {
   },
   ep1_t13_gombal_3: {
     chapter: "Ep 1 — Hari 4: Hujan di Parkiran",
-    bg: "assets/bg/Lorong_Kampus.jpg",
+    bg: "assets/bg/Parkiran_Hujan.jpg",
     char: "assets/char/alya_datar.png",
     speaker: "Alya",
     text: "Ya udah aku batalin ojolnya sekarang.",
@@ -1664,7 +1664,7 @@ const STORY_DATA = {
   },
   ep1_t13_bad_1: {
     chapter: "Ep 1 — Hari 4: Hujan di Parkiran",
-    bg: "assets/bg/Lorong_Kampus.jpg",
+    bg: "assets/bg/Parkiran_Hujan.jpg",
     char: "assets/char/alya_datar.png",
     speaker: "Alya",
     text: "Oh... iya, aman kok. Hati-hati di jalan, {mc}.",
@@ -1672,7 +1672,7 @@ const STORY_DATA = {
   },
   ep1_t13_bad_2: {
     chapter: "Ep 1 — Hari 4: Hujan di Parkiran",
-    bg: "assets/bg/Lorong_Kampus.jpg",
+    bg: "assets/bg/Parkiran_Hujan.jpg",
     char: "assets/char/alya_lelah.png",
     speaker: "Narator",
     text: "Kamu pulang lebih dulu, sementara Alya menunggu sendirian di teras kampus sampai malam.",
@@ -1682,7 +1682,7 @@ const STORY_DATA = {
   // --- HARI 4 — BABAK 14: KLIMAKS TARIKAN UJUNG JAKET DI PARKIRAN ---
   ep1_136: {
     chapter: "Ep 1 — Hari 4: Tarikan Ujung Jaket",
-    bg: "assets/bg/Lorong_Kampus.jpg",
+    bg: "assets/bg/Parkiran_Hujan.jpg",
     char: "assets/char/alya_senyum.png",
     speaker: "Narator",
     text: "Di parkiran motor, Alya sudah mengenakan jas hujan bening dari jok motormu.",
@@ -1690,7 +1690,7 @@ const STORY_DATA = {
   },
   ep1_137: {
     chapter: "Ep 1 — Hari 4: Tarikan Ujung Jaket",
-    bg: "assets/bg/Lorong_Kampus.jpg",
+    bg: "assets/bg/Parkiran_Hujan.jpg",
     char: "assets/char/alya_salting.png",
     speaker: "Alya",
     text: "{mc}... tunggu sebentar sebelum naik motor.",
@@ -1698,7 +1698,7 @@ const STORY_DATA = {
   },
   ep1_138: {
     chapter: "Ep 1 — Hari 4: Tarikan Ujung Jaket",
-    bg: "assets/bg/Lorong_Kampus.jpg",
+    bg: "assets/bg/Parkiran_Hujan.jpg",
     char: "assets/char/alya_canggung.png",
     speaker: "{mc}",
     text: "Kenapa, Al? Jas hujannya kebesaran ya?",
@@ -1706,7 +1706,7 @@ const STORY_DATA = {
   },
   ep1_139: {
     chapter: "Ep 1 — Hari 4: Tarikan Ujung Jaket",
-    bg: "assets/bg/Lorong_Kampus.jpg",
+    bg: "assets/bg/Parkiran_Hujan.jpg",
     char: "assets/char/alya_salting.png",
     speaker: "Alya",
     text: "Bukan itu... Padahal hari pertama aku judes banget ke kamu, kenapa kamu tetep sabar bantuin dari awal sampai bela-belain nganter pulang hujan-hujan gini?",
@@ -1715,14 +1715,14 @@ const STORY_DATA = {
 
   ep1_trap14: {
     chapter: "Ep 1 — Hari 4: Tarikan Ujung Jaket",
-    bg: "assets/bg/Lorong_Kampus.jpg",
+    bg: "assets/bg/Parkiran_Hujan.jpg",
     char: "assets/char/alya_salting.png",
     speaker: "{mc} (Batin)",
     thought: true,
     text: "(Jemarinya memegang pelan ujung lengan jaketmu saat dia menatapku di bawah atap parkiran.)",
     choices: [
       { text: "\"Soalnya sejak hari pertama aku udah betah banget godain kamu pas lagi judes.\"", affection: -15, target: "ending_gombal_fatal" },
-      { text: "\"Karena di balik sikap galakmu aku lihat kamu tulus, Al—dan aku memang pengin kenal kamu lebih dekat.\"", affection: 8, target: "ending_true_ep1" },
+      { text: "\"Karena di balik sikap galakmu aku lihat kamu tulus, Al—dan aku memang pengin kenal kamu lebih dekat.\"", affection: 10, target: "ending_true_ep1" },
       { text: "\"Karena kita satu tim, Al. Kamu pulang aman, urusan kelompok kita tuntas.\"", affection: -15, target: "ending_friendzone" }
     ]
   },
@@ -2191,28 +2191,28 @@ const STORY_DATA = {
   // --- HARI 2 — BABAK 5: KAMIS SORE & PESAN SINGKAT TANPA KABAR ---
   ep2_42: {
     chapter: "Ep 2 — Hari 2: Janji Sore yang Tertunda",
-    bg: "assets/bg/Kamar_Siang.jpg",
+    bg: "assets/bg/Lab_Kampus.jpg",
     speaker: "Narator",
     text: "Kamis pukul 17.15 sore. Kamu baru selesai membantu Kevin memperbaiki file presentasinya yang rusak di lab, dan baru sadar belum mengabari Alya.",
     next: "ep2_43"
   },
   ep2_43: {
     chapter: "Ep 2 — Hari 2: Janji Sore yang Tertunda",
-    bg: "assets/bg/Kamar_Siang.jpg",
+    bg: "assets/bg/Lab_Kampus.jpg",
     speaker: "{mc}",
     text: "Astaga, udah jam lima lewat! Padahal tadi siang bilang mau pulang bareng jam setengah lima. Ada dua chat masuk dari Alya...",
     next: "ep2_44"
   },
   ep2_44: {
     chapter: "Ep 2 — Hari 2: Janji Sore yang Tertunda",
-    bg: "assets/bg/Kamar_Siang.jpg",
+    bg: "assets/bg/Lab_Kampus.jpg",
     speaker: "Chat Alya (16.35)",
     text: "\"{mc}, jadi bareng ke gerbang depan nggak? Aku udah selesai kelas.\"",
     next: "ep2_45"
   },
   ep2_45: {
     chapter: "Ep 2 — Hari 2: Janji Sore yang Tertunda",
-    bg: "assets/bg/Kamar_Siang.jpg",
+    bg: "assets/bg/Lab_Kampus.jpg",
     speaker: "Chat Alya (17.05)",
     text: "\"Oh masih sibuk ya. Nggak ada apa-apa kok, aku udah naik ojol duluan.\"",
     next: "ep2_trap5"
@@ -2220,7 +2220,7 @@ const STORY_DATA = {
 
   ep2_trap5: {
     chapter: "Ep 2 — Hari 2: Janji Sore yang Tertunda",
-    bg: "assets/bg/Kamar_Siang.jpg",
+    bg: "assets/bg/Lab_Kampus.jpg",
     speaker: "{mc} (Batin)",
     thought: true,
     text: "(Dua pesan Alya berjarak tiga puluh menit, dan status terakhirnya terlihat satu menit lalu.)",
@@ -2232,42 +2232,42 @@ const STORY_DATA = {
   },
   ep2_t5_ok_1: {
     chapter: "Ep 2 — Hari 2: Janji Sore yang Tertunda",
-    bg: "assets/bg/Kamar_Siang.jpg",
+    bg: "assets/bg/Lab_Kampus.jpg",
     speaker: "Chat Alya",
     text: "\"...Lain kali kalau ketahan kasih kabar singkat aja biar aku nggak nunggu di lobi. Ya udah, besok kopi di kafe biasa.\"",
     next: "ep2_t5_ok_2"
   },
   ep2_t5_ok_2: {
     chapter: "Ep 2 — Hari 2: Janji Sore yang Tertunda",
-    bg: "assets/bg/Kamar_Siang.jpg",
+    bg: "assets/bg/Lab_Kampus.jpg",
     speaker: "{mc}",
     text: "Untung langsung minta maaf jujur. Besok nggak boleh telat ngabarin lagi.",
     next: "ep2_53"
   },
   ep2_t5_gombal_1: {
     chapter: "Ep 2 — Hari 2: Janji Sore yang Tertunda",
-    bg: "assets/bg/Kamar_Siang.jpg",
+    bg: "assets/bg/Lab_Kampus.jpg",
     speaker: "Chat Alya",
     text: "\"Aku udah nunggu setengah jam tanpa kabar, nggak usah dibales bercanda gitu.\"",
     next: "ep2_t5_gombal_2"
   },
   ep2_t5_gombal_2: {
     chapter: "Ep 2 — Hari 2: Janji Sore yang Tertunda",
-    bg: "assets/bg/Kamar_Siang.jpg",
+    bg: "assets/bg/Lab_Kampus.jpg",
     speaker: "{mc}",
     text: "Waduh, salah langkah banget ngirim kalimat barusan...",
     next: "ep2_53"
   },
   ep2_t5_bad_1: {
     chapter: "Ep 2 — Hari 2: Janji Sore yang Tertunda",
-    bg: "assets/bg/Kamar_Siang.jpg",
+    bg: "assets/bg/Lab_Kampus.jpg",
     speaker: "Chat Alya",
     text: "\"Iya.\"",
     next: "ep2_t5_bad_2"
   },
   ep2_t5_bad_2: {
     chapter: "Ep 2 — Hari 2: Janji Sore yang Tertunda",
-    bg: "assets/bg/Kamar_Siang.jpg",
+    bg: "assets/bg/Lab_Kampus.jpg",
     speaker: "{mc}",
     text: "Cuma dibales satu kata sama titik...",
     next: "ep2_53"
@@ -2602,14 +2602,14 @@ const STORY_DATA = {
   // --- HARI 4 — BABAK 10: SABTU MALAM & PENUTUPAN JALAN MENUJU KOS ---
   ep2_94: {
     chapter: "Ep 2 — Hari 4: Malam Minggu di Perjalanan",
-    bg: "assets/bg/Kamar_Siang.jpg",
+    bg: "assets/bg/Jalan_Malam.jpg",
     speaker: "Narator",
     text: "Sabtu pukul 18.45 malam. Di tengah perjalanan menuju kos Alya, jalan utama mendadak ditutup karena ada perbaikan saluran air.",
     next: "ep2_95"
   },
   ep2_95: {
     chapter: "Ep 2 — Hari 4: Malam Minggu di Perjalanan",
-    bg: "assets/bg/Kamar_Siang.jpg",
+    bg: "assets/bg/Jalan_Malam.jpg",
     speaker: "{mc}",
     text: "Waduh, harus muter lewat jalan belakang ini. Estimasi sampai kos Alya bakal mundur sekitar lima belas menit...",
     next: "ep2_trap10"
@@ -2617,7 +2617,7 @@ const STORY_DATA = {
 
   ep2_trap10: {
     chapter: "Ep 2 — Hari 4: Malam Minggu di Perjalanan",
-    bg: "assets/bg/Kamar_Siang.jpg",
+    bg: "assets/bg/Jalan_Malam.jpg",
     speaker: "{mc} (Batin)",
     thought: true,
     text: "(Jam di dashboard motor menunjukkan pukul 18.47 sementara jalur alternatif mulai padat.)",
@@ -2629,42 +2629,42 @@ const STORY_DATA = {
   },
   ep2_t10_ok_1: {
     chapter: "Ep 2 — Hari 4: Malam Minggu di Perjalanan",
-    bg: "assets/bg/Kamar_Siang.jpg",
+    bg: "assets/bg/Jalan_Malam.jpg",
     speaker: "Chat Alya",
     text: "\"Oke, hati-hati di jalan, nggak usah ngebut. Aku tunggu di ruang tamu dulu.\"",
     next: "ep2_t10_ok_2"
   },
   ep2_t10_ok_2: {
     chapter: "Ep 2 — Hari 4: Malam Minggu di Perjalanan",
-    bg: "assets/bg/Kamar_Siang.jpg",
+    bg: "assets/bg/Jalan_Malam.jpg",
     speaker: "{mc}",
     text: "Syukurlah dia nggak nunggu di luar kedinginan.",
     next: "ep2_104"
   },
   ep2_t10_gombal_1: {
     chapter: "Ep 2 — Hari 4: Malam Minggu di Perjalanan",
-    bg: "assets/bg/Kamar_Siang.jpg",
+    bg: "assets/bg/Jalan_Malam.jpg",
     speaker: "Chat Alya",
     text: "\"Nggak usah ngebut, hati-hati di jalan.\"",
     next: "ep2_t10_gombal_2"
   },
   ep2_t10_gombal_2: {
     chapter: "Ep 2 — Hari 4: Malam Minggu di Perjalanan",
-    bg: "assets/bg/Kamar_Siang.jpg",
+    bg: "assets/bg/Jalan_Malam.jpg",
     speaker: "{mc}",
     text: "Gas pelan tapi pasti.",
     next: "ep2_104"
   },
   ep2_t10_bad_1: {
     chapter: "Ep 2 — Hari 4: Malam Minggu di Perjalanan",
-    bg: "assets/bg/Kamar_Siang.jpg",
+    bg: "assets/bg/Jalan_Malam.jpg",
     speaker: "Narator",
     text: "Kamu memilih terus melaju tanpa memberi kabar hingga tiba pukul 19.18.",
     next: "ep2_t10_bad_2"
   },
   ep2_t10_bad_2: {
     chapter: "Ep 2 — Hari 4: Malam Minggu di Perjalanan",
-    bg: "assets/bg/Kamar_Siang.jpg",
+    bg: "assets/bg/Jalan_Malam.jpg",
     speaker: "{mc}",
     text: "Akhirnya sampai juga depan gerbang kos Alya.",
     next: "ep2_104"
@@ -2673,7 +2673,7 @@ const STORY_DATA = {
   // --- HARI 4 — BABAK 11: TIBA TELAT DI DEPAN KOS ALYA ---
   ep2_104: {
     chapter: "Ep 2 — Hari 4: Depan Gerbang Kos",
-    bg: "assets/bg/Lorong_Kampus.jpg",
+    bg: "assets/bg/Kos_Malam.jpg",
     char: "assets/char/alya_ngambek.png",
     speaker: "Narator",
     text: "Pukul 19.18 malam. Alya berdiri di teras depan kos mengenakan jaket rajut krem, menatap jam tangannya.",
@@ -2681,7 +2681,7 @@ const STORY_DATA = {
   },
   ep2_105: {
     chapter: "Ep 2 — Hari 4: Depan Gerbang Kos",
-    bg: "assets/bg/Lorong_Kampus.jpg",
+    bg: "assets/bg/Kos_Malam.jpg",
     char: "assets/char/alya_ngambek.png",
     speaker: "Alya",
     text: "Telat delapan belas menit dari janji awal, {mc}.",
@@ -2690,7 +2690,7 @@ const STORY_DATA = {
 
   ep2_trap11: {
     chapter: "Ep 2 — Hari 4: Depan Gerbang Kos",
-    bg: "assets/bg/Lorong_Kampus.jpg",
+    bg: "assets/bg/Kos_Malam.jpg",
     char: "assets/char/alya_ngambek.png",
     speaker: "{mc} (Batin)",
     thought: true,
@@ -2703,7 +2703,7 @@ const STORY_DATA = {
   },
   ep2_t11_ok_1: {
     chapter: "Ep 2 — Hari 4: Depan Gerbang Kos",
-    bg: "assets/bg/Lorong_Kampus.jpg",
+    bg: "assets/bg/Kos_Malam.jpg",
     char: "assets/char/alya_salting.png",
     speaker: "Alya",
     text: "Sempet-sempetnya mampir beli minuman hangat... ya udah, dimaafin. Makasih, {mc}.",
@@ -2711,7 +2711,7 @@ const STORY_DATA = {
   },
   ep2_t11_ok_2: {
     chapter: "Ep 2 — Hari 4: Depan Gerbang Kos",
-    bg: "assets/bg/Lorong_Kampus.jpg",
+    bg: "assets/bg/Kos_Malam.jpg",
     char: "assets/char/alya_senyum.png",
     speaker: "{mc}",
     text: "Nih helm-nya, yuk berangkat ke pameran buku.",
@@ -2719,7 +2719,7 @@ const STORY_DATA = {
   },
   ep2_t11_gombal_1: {
     chapter: "Ep 2 — Hari 4: Depan Gerbang Kos",
-    bg: "assets/bg/Lorong_Kampus.jpg",
+    bg: "assets/bg/Kos_Malam.jpg",
     char: "assets/char/alya_ngambek.png",
     speaker: "Alya",
     text: "Nggak usah nutupin telat pakai gombal! Cepetan jalan keburu acaranya tutup!",
@@ -2727,7 +2727,7 @@ const STORY_DATA = {
   },
   ep2_t11_gombal_2: {
     chapter: "Ep 2 — Hari 4: Depan Gerbang Kos",
-    bg: "assets/bg/Lorong_Kampus.jpg",
+    bg: "assets/bg/Kos_Malam.jpg",
     char: "assets/char/alya_datar.png",
     speaker: "{mc}",
     text: "Iya, maaf, Al. Yuk naik.",
@@ -2735,7 +2735,7 @@ const STORY_DATA = {
   },
   ep2_t11_bad_1: {
     chapter: "Ep 2 — Hari 4: Depan Gerbang Kos",
-    bg: "assets/bg/Lorong_Kampus.jpg",
+    bg: "assets/bg/Kos_Malam.jpg",
     char: "assets/char/alya_ngambek.png",
     speaker: "Alya",
     text: "Kalau tahu malam minggu macet harusnya berangkat lebih awal, bukan nyalahin jalanan.",
@@ -2743,7 +2743,7 @@ const STORY_DATA = {
   },
   ep2_t11_bad_2: {
     chapter: "Ep 2 — Hari 4: Depan Gerbang Kos",
-    bg: "assets/bg/Lorong_Kampus.jpg",
+    bg: "assets/bg/Kos_Malam.jpg",
     char: "assets/char/alya_datar.png",
     speaker: "{mc}",
     text: "Iya, salahku, Al. Ayo berangkat sekarang.",
@@ -2913,7 +2913,7 @@ const STORY_DATA = {
   // --- HARI 4 — BABAK 14: KLIMAKS DEPAN GERBANG KOS ---
   ep2_129: {
     chapter: "Ep 2 — Hari 4: Kejelasan Malam Minggu",
-    bg: "assets/bg/Lorong_Kampus.jpg",
+    bg: "assets/bg/Kos_Malam.jpg",
     char: "assets/char/alya_salting.png",
     speaker: "Narator",
     text: "Pukul 21.30 malam di depan gerbang kos Alya. Suasana jalan sudah sepi.",
@@ -2921,7 +2921,7 @@ const STORY_DATA = {
   },
   ep2_130: {
     chapter: "Ep 2 — Hari 4: Kejelasan Malam Minggu",
-    bg: "assets/bg/Lorong_Kampus.jpg",
+    bg: "assets/bg/Kos_Malam.jpg",
     char: "assets/char/alya_canggung.png",
     speaker: "Alya",
     text: "Makasih buat malam ini, {mc}. Beneran seru banget jalan tanpa mikirin tugas sama sekali.",
@@ -2929,7 +2929,7 @@ const STORY_DATA = {
   },
   ep2_131: {
     chapter: "Ep 2 — Hari 4: Kejelasan Malam Minggu",
-    bg: "assets/bg/Lorong_Kampus.jpg",
+    bg: "assets/bg/Kos_Malam.jpg",
     char: "assets/char/alya_salting.png",
     speaker: "Alya",
     text: "Cuma... aku nggak mau nebak-nebak lagi. Kita jalan berdua malam minggu ini, sebenarnya statusku di matamu apa?",
@@ -2938,7 +2938,7 @@ const STORY_DATA = {
 
   ep2_trap14: {
     chapter: "Ep 2 — Hari 4: Kejelasan Malam Minggu",
-    bg: "assets/bg/Lorong_Kampus.jpg",
+    bg: "assets/bg/Kos_Malam.jpg",
     char: "assets/char/alya_salting.png",
     speaker: "{mc} (Batin)",
     thought: true,
@@ -2946,7 +2946,7 @@ const STORY_DATA = {
     choices: [
       { text: "\"Kamu itu alasan kenapa malam mingguku nggak pernah sepi lagi, Al.\"", affection: -15, target: "ending_gombal_fatal_ep2" },
       { text: "\"Kamu partner terbaik sekaligus teman paling nyambung di kampus, Al.\"", affection: -15, target: "ending_ep2_temen" },
-      { text: "\"Bukan sekadar teman lagi, Al. Aku suka sama kamu, dan aku pengin kita jalan bareng secara resmi.\"", affection: 8, target: "ending_true_ep2" }
+      { text: "\"Bukan sekadar teman lagi, Al. Aku suka sama kamu, dan aku pengin kita jalan bareng secara resmi.\"", affection: 10, target: "ending_true_ep2" }
     ]
   },
 
@@ -4359,7 +4359,7 @@ const STORY_DATA = {
   },
   ep4_cafe_1: {
     chapter: "Ep 4 — Malam Perayaan di Kafe",
-    bg: "assets/bg/Cafe.jpg",
+    bg: "assets/bg/Cafe_Malam.jpg",
     char: "assets/char/alya_senyum.png",
     speaker: "Narator",
     text: "Malam harinya, suasana kafe terasa hangat dengan lampu temaram. Tanpa tumpukan diktat kuliah di atas meja, Alya terlihat jauh lebih tenang dan manis dari biasanya.",
@@ -4367,7 +4367,7 @@ const STORY_DATA = {
   },
   ep4_cafe_2: {
     chapter: "Ep 4 — Malam Perayaan di Kafe",
-    bg: "assets/bg/Cafe.jpg",
+    bg: "assets/bg/Cafe_Malam.jpg",
     char: "assets/char/alya_datar.png",
     speaker: "Alya",
     text: "Jujur, kemarin aku sempat takut kamu bakal nyerah pas dibanding-bandingin sama Damar. Aku bawel dan suka marah-marah ke kamu tuh karena aku peduli, {mc}.",
@@ -4375,7 +4375,7 @@ const STORY_DATA = {
   },
   ep4_cafe_3: {
     chapter: "Ep 4 — Malam Perayaan di Kafe",
-    bg: "assets/bg/Cafe.jpg",
+    bg: "assets/bg/Cafe_Malam.jpg",
     char: "assets/char/alya_salting.png",
     speaker: "Alya",
     text: "Cuma... kadang aku capek kalau orang-orang tahunya kita cuma 'partner belajar' atau 'teman satu kelas' doang.",
@@ -4383,7 +4383,7 @@ const STORY_DATA = {
   },
   ep4_choice_3: {
     chapter: "Ep 4 — Malam Perayaan di Kafe",
-    bg: "assets/bg/Cafe.jpg",
+    bg: "assets/bg/Cafe_Malam.jpg",
     char: "assets/char/alya_datar.png",
     speaker: "{mc} (Batin)",
     thought: true,
@@ -4391,7 +4391,7 @@ const STORY_DATA = {
     choices: [
       {
         text: "Akui bahwa alasanmu berjuang keras di UTS ini karena ingin pantas di samping Alya",
-        affection: 8,
+        affection: 15,
         target: "ep4_c3_jujur"
       },
       {
@@ -4403,7 +4403,7 @@ const STORY_DATA = {
   },
   ep4_c3_jujur: {
     chapter: "Ep 4 — Malam Perayaan di Kafe",
-    bg: "assets/bg/Cafe.jpg",
+    bg: "assets/bg/Cafe_Malam.jpg",
     char: "assets/char/alya_salting.png",
     speaker: "Alya",
     text: "Kamu tuh... kalau ngomong suka bikin orang nggak bisa bales marah tahu nggak?! Ayo keluar, udaranya mulai pengap di dalam.",
@@ -4411,7 +4411,7 @@ const STORY_DATA = {
   },
   ep4_c3_ngeles: {
     chapter: "Ep 4 — Malam Perayaan di Kafe",
-    bg: "assets/bg/Cafe.jpg",
+    bg: "assets/bg/Cafe_Malam.jpg",
     char: "assets/char/alya_ngambek.png",
     speaker: "Alya",
     text: "Hmph. Selalu aja muter-muter kalau diajak ngomong serius. Ayo pulang aja deh.",
@@ -4419,7 +4419,7 @@ const STORY_DATA = {
   },
   ep4_jalan_1: {
     chapter: "Ep 4 — Kepastian di Taman Malam",
-    bg: "assets/bg/Taman_Malam.jpg",
+    bg: "assets/bg/Jalan_Malam.jpg",
     char: "assets/char/alya_datar.png",
     speaker: "Narator",
     text: "Kami berjalan berdampingan menyusuri trotoar malam yang diterangi lampu jalan. Angin malam berembus pelan, membuat langkah Alya mendadak melambat.",
@@ -4427,7 +4427,7 @@ const STORY_DATA = {
   },
   ep4_jalan_2: {
     chapter: "Ep 4 — Kepastian di Taman Malam",
-    bg: "assets/bg/Taman_Malam.jpg",
+    bg: "assets/bg/Jalan_Malam.jpg",
     char: "assets/char/alya_datar.png",
     speaker: "Alya",
     text: "{mc}... berhenti bentar di taman depan yuk. Aku mau nanya satu hal terakhir sebelum kita pulang.",
